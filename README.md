@@ -1,5 +1,7 @@
 # シンプルなドロップシャドウ / Simple Drop Shadow
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/simple-drop-shadow)
+
 OBS Studio 向けのシンプルなドロップシャドウフィルタプラグインです。
 
 A simple drop shadow filter plugin for OBS Studio.
@@ -198,3 +200,11 @@ AllegroMoltoV - https://www.allegromoltov.jp
 ### v0.1.0 (2026-01-04)
 
 - 最初の公開版です。
+
+---
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://a11v.dev/logo-on-dark.svg"><img src="https://a11v.dev/logo-on-light.svg" alt="a11v lab" width="120"></picture>
+
+by [a11v lab](https://a11v.dev/simple-drop-shadow).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
