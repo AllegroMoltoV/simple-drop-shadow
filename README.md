@@ -8,7 +8,7 @@ A simple drop shadow filter plugin for OBS Studio.
 
 ![シンプルドロップシャドウのフィルタ設定画面で、X座標・Y座標・ぼかし半径のスライダーを動かす様子](docs/images/obs-simple-drop-shadow.gif)
 
-[配信プラグイン倉庫くん](https://soko-kun.allegromoltov.jp/plugins/allegromoltov/obs-simple-drop-shadow) にも掲載しています。 / Also listed on [Plugin Soko-kun](https://soko-kun.allegromoltov.jp/plugins/allegromoltov/obs-simple-drop-shadow?lang=en).
+[配信プラグイン倉庫くん](https://soko-kun.a11v.dev/plugins/allegromoltov/simple-drop-shadow) にも掲載しています。 / Also listed on [Plugin Soko-kun](https://soko-kun.a11v.dev/plugins/allegromoltov/simple-drop-shadow?lang=en).
 
 ## Features / 機能
 
