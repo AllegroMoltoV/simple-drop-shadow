@@ -1,1 +1,10 @@
-{"name": "シンプルなドロップシャドウ / Simple Drop Shadow", "os": ["windows", "linux"]}
+{
+  "name": "シンプルなドロップシャドウ / Simple Drop Shadow",
+  "os": [
+    "windows",
+    "linux"
+  ],
+  "paidFeatures": false,
+  "paidServices": [],
+  "restrictedAssets": false
+}

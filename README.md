@@ -22,6 +22,12 @@ A simple drop shadow filter plugin for OBS Studio.
 
 X座標・Y座標・ぼかし半径・不透明度はスライダーで操作できます。スライダーの横の数値欄に直接入力することもできます。
 
+## Verifying downloads / 配布ファイルの確認
+
+Before extracting the download, calculate its SHA-256 hash. In PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath "path to the file"` with the actual file path. Use the file only if the hash matches the value after `sha256:` for the same filename and version on GitHub Releases.
+
+展開前に、ダウンロードしたファイルのSHA-256を計算します。WindowsのPowerShellでは、`Get-FileHash -Algorithm SHA256 -LiteralPath "ファイルのパス"`の引数に実際のパスを指定します。GitHub Releasesで同じバージョン、同じファイル名の`sha256:`に続く値と照合し、一致したファイルだけを使ってください。
+
 ## Installation / インストール
 
 ### Windows
